@@ -10,4 +10,5 @@ I build AI systems that run in production, and I prove they work with numbers.
 [![Tools](https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,kubernetes,aws,azure,postgres,kafka,linux&perline=11)](https://github.com/Layeser/ai-portfolio)
 
 Code, tests and results: **[ai-portfolio](https://github.com/Layeser/ai-portfolio)** ·
-[website](https://layeser.github.io) · [LinkedIn](https://www.linkedin.com/in/sekou-kaba-ai)
+[live demos 🤗](https://huggingface.co/spaces/layeser/ml-from-scratch-demos) ·
+[website](https://layeser.github.io) · [LinkedIn](https://www.linkedin.com/in/sekou-kaba-ai) · [Hugging Face](https://huggingface.co/layeser)
